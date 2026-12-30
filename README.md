@@ -10,6 +10,13 @@ The dashboard allows users to monitor revenue trends, evaluate branch performanc
 
 ![Consumer Electronics Sales Dashboard](dashboard.png)
 
+## Project File
+
+[Download the Excel Workbook](./Consumer_Electronics_Sales_Analysis.xlsx)
+
+Open the workbook using Microsoft Excel to explore the
+interactive dashboard, slicers, PivotTables, and calculations.
+
 ## Project Objectives
 
 - Monitor overall revenue, units sold, and total orders.
